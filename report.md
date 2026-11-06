@@ -54,6 +54,7 @@ ip a show ens18
 sudo ip address del 172.26.101.140/16 dev ens18
 ```
 ![Удаление добавленного ip](e2.2.1.png)
+
 3. Полная очистка адресов с интерфейса ens18:
 ```
 sudo ip address flush dev ens18
