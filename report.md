@@ -130,8 +130,7 @@ cat /etc/network/interfaces
 
 **настройка ip для интерфейса ens18:**
 
-```text
-# Настройка постоянного статического ip-адреса для интерфейса ens18
+```
 auto ens18
 iface ens18 inet static
     address 172.26.100.140
